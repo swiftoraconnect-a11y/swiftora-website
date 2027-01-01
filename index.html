@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swiftora | Find the Right Service</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;color:#172033;background:#fff;line-height:1.6}
+header{background:#101c38;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:26px;font-weight:800;color:#55d6be}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{padding:75px 7%;background:linear-gradient(120deg,#101c38,#173c69);color:white}
+.hero h1{font-size:clamp(35px,6vw,58px);line-height:1.15;max-width:700px}
+.hero p{margin:20px 0;color:#dce8f7;max-width:570px}
+.btn{display:inline-block;background:#55d6be;color:#10223b;padding:13px 23px;border-radius:7px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+section{padding:60px 7%}
+h2{font-size:30px;margin-bottom:12px}
+.sub{color:#667085;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{padding:24px;border:1px solid #e5eaf1;border-radius:12px;background:#fff}
+.card h3{margin:10px 0}
+.icon{font-size:30px}
+.steps{background:#f3f7fb}
+.form-area{background:#f3f7fb}
+form{max-width:650px;background:white;padding:25px;border-radius:12px;border:1px solid #e5eaf1}
+label{display:block;margin:14px 0 5px;font-weight:bold}
+input,select,textarea{width:100%;padding:13px;border:1px solid #ccd5e0;border-radius:6px;font-size:15px}
+textarea{min-height:110px}
+form button{margin-top:20px;width:100%;font-size:16px}
+footer{background:#101c38;color:#dce8f7;padding:30px 7%;text-align:center}
+footer strong{color:#55d6be}
+@media(max-width:600px){header{flex-wrap:wrap;gap:12px}nav a{margin-left:10px}.hero{padding-top:55px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">SWIFTORA.</div>
+<nav>
+<a href="#services">Services</a>
+<a href="#how">How it works</a>
+<a href="#request">Get started</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Find the right people to get things done.</h1>
+<p>Swiftora connects customers with reliable service providers. Tell us what you need, and we'll help you find the right connection.</p>
+<a class="btn" href="#request">Submit a Request →</a>
+</div>
+
+<section id="services">
+<h2>What do you need help with?</h2>
+<p class="sub">Whatever you're looking for, start with Swiftora.</p>
+<div class="cards">
+<div class="card"><div class="icon">🔧</div><h3>Repairs & Maintenance</h3><p>Connect with people who can fix and maintain things.</p></div>
+<div class="card"><div class="icon">💻</div><h3>Technology</h3><p>Find technology professionals and digital services.</p></div>
+<div class="card"><div class="icon">🏠</div><h3>Home Services</h3><p>Get connected with professionals for home-related needs.</p></div>
+<div class="card"><div class="icon">🚚</div><h3>Business & Logistics</h3><p>Find business support, delivery and logistics services.</p></div>
+<div class="card"><div class="icon">🎨</div><h3>Creative Services</h3><p>Connect with designers, photographers and creatives.</p></div>
+<div class="card"><div class="icon">✨</div><h3>Other Services</h3><p>Looking for something else? Tell us what you need.</p></div>
+</div>
+</section>
+
+<section class="steps" id="how">
+<h2>How Swiftora works</h2>
+<p class="sub">Getting the right connection is simple.</p>
+<div class="cards">
+<div class="card"><div class="icon">01</div><h3>Submit your request</h3><p>Tell us what service you need and where you need it.</p></div>
+<div class="card"><div class="icon">02</div><h3>We find a provider</h3><p>Swiftora works to connect you with a suitable service provider.</p></div>
+<div class="card"><div class="icon">03</div><h3>Get connected</h3><p>We facilitate the connection between you and the provider.</p></div>
+<div class="card"><div class="icon">04</div><h3>Swiftora service fee</h3><p>After a successful connection, you pay Swiftora separately under the agreed fee arrangement.</p></div>
+</div>
+</section>
+
+<section class="form-area" id="request">
+<h2>Tell us what you need</h2>
+<p class="sub">Complete the form and let Swiftora help you find a provider.</p>
+
+<form action="https://formsubmit.co/swiftora.connect@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New Swiftora Customer Request">
+<input type="hidden" name="_template" value="table">
+
+<label>Your full name</label>
+<input type="text" name="Name" placeholder="Enter your name" required>
+
+<label>Email address</label>
+<input type="email" name="Email" placeholder="Enter your email" required>
+
+<label>Phone / WhatsApp number</label>
+<input type="tel" name="Phone" placeholder="Enter your phone number" required>
+
+<label>Service required</label>
+<select name="Service" required>
+<option value="">Select a service</option>
+<option>Repairs & Maintenance</option>
+<option>Technology</option>
+<option>Home Services</option>
+<option>Business & Logistics</option>
+<option>Creative Services</option>
+<option>Other</option>
+</select>
+
+<label>Location</label>
+<input type="text" name="Location" placeholder="Where do you need the service?" required>
+
+<label>Describe what you need</label>
+<textarea name="Request details" placeholder="Explain what you are looking for..." required></textarea>
+
+<button class="btn" type="submit">Send My Request →</button>
+</form>
+</section>
+
+<footer>
+<div class="logo">SWIFTORA.</div>
+<p>Making the right connections easier.</p>
+<p>Contact: swiftora.connect@gmail.com</p>
+<p>© 2027 Swiftora. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
